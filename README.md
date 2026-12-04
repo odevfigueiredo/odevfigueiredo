@@ -24,8 +24,6 @@ Estudante de Análise e Desenvolvimento de Sistemas pela UNINTER e técnico em E
 | [SurvivalServer](https://github.com/odevfigueiredo/SurvivalServer) | Self-hosted offline library, NAS and local networking | Public project — documentation and releases |
 | [FinTrack](https://github.com/odevfigueiredo/fintrack) | Personal finance applications | Portfolio project |
 | [FitPlanner](https://github.com/odevfigueiredo/fitplanner) | Workout planning | Portfolio project |
-| [AWS Virtual Pharmacy](https://github.com/odevfigueiredo/plataforma-farmacia-virtual-aws) | Cloud architecture | Learning project |
-| [Python ETL](https://github.com/odevfigueiredo/etl-ia-generativa-python) | Data processing | Learning project |
 
 Centavento is not yet available on Google Play. Public information will be updated when a release is ready.
 
