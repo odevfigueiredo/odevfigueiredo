@@ -16,16 +16,14 @@ I develop independent software and self-hosted infrastructure projects while stu
 
 Estudante de Análise e Desenvolvimento de Sistemas pela UNINTER e técnico em Eletrotécnica pela FAETEC. Meus projetos exploram desenvolvimento de aplicações, infraestrutura Linux, redes locais, automação e organização de dados.
 
-## Featured projects
+## Featured projects / Projetos em destaque
 
 | Project | Focus | Status |
 | --- | --- | --- |
 | **Centavento** | Personal finance management for multiple platforms | In development; Google Play release planned, subject to validation |
-| [SurvivalServer](https://github.com/odevfigueiredo/SurvivalServer) | Self-hosted offline library, NAS and local networking | Public project — documentation and releases |
-| [FinTrack](https://github.com/odevfigueiredo/fintrack) | Personal finance applications | Portfolio project |
-| [FitPlanner](https://github.com/odevfigueiredo/fitplanner) | Workout planning | Portfolio project |
-
-Centavento is not yet available on Google Play. Public information will be updated when a release is ready.
+| [SurvivalServer](https://github.com/odevfigueiredo/SurvivalServer) | Self-hosted offline library, NAS and local networking | [Installation guide](https://github.com/odevfigueiredo/SurvivalServer/blob/main/docs/INSTALLATION.md) · [Releases](https://github.com/odevfigueiredo/SurvivalServer/releases) |
+| [FinTrack](https://github.com/odevfigueiredo/fintrack) | Personal finance applications | [Build and tests](https://github.com/odevfigueiredo/fintrack/actions/workflows/ci.yml) |
+| [FitPlanner](https://github.com/odevfigueiredo/fitplanner) | Workout planning | [Build and tests](https://github.com/odevfigueiredo/fitplanner/actions/workflows/ci.yml) |
 
 ## Technologies in practice and study
 
@@ -35,8 +33,6 @@ Centavento is not yet available on Google Play. Public information will be updat
 | Infrastructure | Linux, Docker, Nginx, Raspberry Pi, networking |
 | Data and APIs | SQL, SQLite, MySQL, REST |
 | Engineering | Git, GitHub Actions, automated tests, technical documentation |
-
-These technologies represent ongoing study and project practice, not certifications or claims of seniority.
 
 ## Education
 
