@@ -6,7 +6,7 @@
 
 Systems Analysis and Development student · Electrotechnics technician · Rio de Janeiro, Brazil
 
-[LinkedIn](https://www.linkedin.com/in/jonathafigueiredo/) · [Portfolio repository](https://github.com/odevfigueiredo/jonathafigueiredo) · [Contact](mailto:jon.setup.comercial@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jonathafigueiredo/) · [Portfolio website](https://odevfigueiredo.github.io/jonathafigueiredo/) · [Contact](mailto:jon.setup.comercial@gmail.com)
 
 </div>
 
