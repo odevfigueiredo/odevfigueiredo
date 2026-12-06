@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Jonatha Figueiredo</title><desc id="desc">Software development, IT infrastructure and automation.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#101319"/><stop offset="1" stop-color="#090b10"/></linearGradient><linearGradient id="red"><stop stop-color="#ef4444"/><stop offset="1" stop-color="#991b1b"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern></defs>
+<rect width="1200" height="280" rx="16" fill="url(#bg)"/><rect width="1200" height="280" rx="16" fill="url(#grid)"/>
+<path d="M880 0h320v280H700z" fill="#dc2626" opacity=".045"/><path d="M1010 0L830 280M1110 0L930 280M1210 0L1030 280" stroke="#dc2626" stroke-opacity=".25" stroke-width="1.5"/>
+<rect x="44" y="42" width="5" height="196" rx="2.5" fill="url(#red)"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="76" y="67" font-size="16" font-weight="700" letter-spacing="3" fill="#f87171">PORTFOLIO / DEVELOPER PROFILE</text><text x="76" y="136" font-size="58" font-weight="700" fill="#f8fafc">Jonatha Figueiredo</text><text x="78" y="183" font-size="25" fill="#d1d5db">Software development · IT infrastructure · Automation</text><text x="78" y="226" font-size="18" fill="#9ca3af">Systems Analysis and Development student | Rio de Janeiro, Brazil</text></g>
+<g transform="translate(1025 104)" fill="none" stroke="#ef4444" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"><path d="M-20 8l-24 25 24 25M48 8l24 25-24 25M23 0L5 66"/></g>
+</svg>
